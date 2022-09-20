@@ -1,5 +1,3 @@
-Welcome to the Shannon-Health-Mobile-App wiki!
-
 # Team HPCS
 [Seokhee Han](https://github.com/Han5420)
 
