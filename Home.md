@@ -7,3 +7,9 @@
 
 [Ricky Perez](https://github.com/rickyp51)
 
+# Vision Statement
+We would like to develop a consumer facing mobile application for patients with various
+features that help them easily find the services they are looking for. Some of the features
+that will be in the app include: providing the urgent Care wait times, Chat bot feature
+(works from website Chat bot), Links to MyChart, Launch telemedicine visits within the
+app, Pay bills within the app, and search for doctors in our system.
