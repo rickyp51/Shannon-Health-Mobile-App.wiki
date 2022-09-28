@@ -15,5 +15,5 @@ that will be in the app include: providing the urgent Care wait times, Chat bot 
 app, Pay bills within the app, and search for doctors in our system.
 
 # Feature List
-> Give patients quick and easy access to important Shannon pages.
-*  App can provide patients with their prescriptions.
+* Give patients quick and easy access to important Shannon pages.
+> App can provide patients with their prescriptions.
