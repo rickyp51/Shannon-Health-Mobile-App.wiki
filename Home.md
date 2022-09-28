@@ -15,7 +15,21 @@ that will be in the app include: providing the urgent Care wait times, Chat bot 
 app, Pay bills within the app, and search for doctors in our system.
 
 # Feature List
-**Give patients quick and easy access to important Shannon pages.**
 
-* App can provide patients with their prescriptions.
-* Patients can reserve their appointments with doctors.
+
+**Give patients quick and easy access to important Shannon pages & links.**
+
+* Patients will be able to find Shannon's contact information quickly (phone number, email, etc.)
+* App can provide patients with their prescriptions and allow patients to print them.
+* Patients can view doctors schedules and be able to schedule appointments.
+* Patients can search for nearby Clinics.
+* Patients can see waiting times for urgent cares across San Angelo.
+* Patients can view & pay their medical bills through the app.
+* Patients can view their MyChart through the app.
+* Patients can check hospital/urgent care visiting hours through an app.
+* Patients can view doctors of different medical fields.
+
+**Patients can be able to communicate with Shannon Chatbot.**
+* Patients will be able to launch telemedicine visits through Chatbot after entering symptoms.
+
+
