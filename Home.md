@@ -13,3 +13,5 @@ features that help them easily find the services they are looking for. Some of t
 that will be in the app include: providing the urgent Care wait times, Chat bot feature
 (works from website Chat bot), Links to MyChart, Launch telemedicine visits within the
 app, Pay bills within the app, and search for doctors in our system.
+
+# Feature List
