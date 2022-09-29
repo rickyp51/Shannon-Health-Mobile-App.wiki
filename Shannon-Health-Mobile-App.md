@@ -43,3 +43,5 @@ accent colors, icons, etc.)
 * Students attending ASU can receive medical treatment at a hospital/urgent near ASU by linking with the Shannon app and providing a valid OneCard.
 * Patients can search for specific information on different medical fields(ex. Cardiology, Dermatology, Ear nose, and throat) and be provided with links to different resources provided by Shannon.
 
+**UML Use Case Diagram**
+![Shannon Mobile App drawio (1)](https://user-images.githubusercontent.com/112724987/192911798-38ab1179-4b4b-493a-84c4-4fad9a992933.png)
