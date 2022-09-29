@@ -15,7 +15,15 @@ that will be in the app include: providing the urgent Care wait times, Chat bot 
 app, Pay bills within the app, and search for doctors in our system.
 
 # Feature List
+**Provide patients with a user friendly pleasing experience.**
 
+* App will greet patients and give them local time and weather.
+* App will be easy to use and will have a aesthetically pleasing theme. (background color,
+accent colors, icons, etc.)
+* Patients can check various health news through the app.
+* Patients will have the option to check their health on a daily basis by completing a simple survey (similar to the ASU daily wellness screening).
+* App will be able to link to Apple Health App (to list health information that emergency responders can use like health conditions, height, weight, etc.)
+* App will be able to link to Android Health App (to list health information that emergency responders can use like health conditions, height, weight, etc.)
 
 **Give patients quick and easy access to important Shannon pages & links.**
 
@@ -30,6 +38,8 @@ app, Pay bills within the app, and search for doctors in our system.
 * Patients can view doctors of different medical fields.
 
 **Patients can be able to communicate with Shannon Chatbot.**
-* Patients will be able to launch telemedicine visits through Chatbot after entering symptoms.
 
+* Patients will be able to launch telemedicine visits through Chatbot after entering symptoms.
+* Students attending ASU can receive medical treatment at a hospital/urgent near ASU by linking with the Shannon app and providing a valid OneCard.
+* Patients can search for specific information on different medical fields(ex. Cardiology, Dermatology, Ear nose, and throat) and be provided with links to different resources provided by Shannon.
 
