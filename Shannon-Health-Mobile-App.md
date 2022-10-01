@@ -49,7 +49,12 @@ accent colors, icons, etc.)
 # Key use-cases
 **Searching for Doctors**
 * User will select the "Search for Providers"
-* Python mechanize script will run to 
+* Python Scrapy script will run to scrape website
+* Information will be displayed to user
+* User will input information into form
+* Mechanize script will run to input information from user into online form
+* Scrapy script will run to scrape results
+* Results will be displayed to user
 
 # Architecture
 **Packages**
