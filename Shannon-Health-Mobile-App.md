@@ -49,4 +49,10 @@ accent colors, icons, etc.)
 # Key use-cases
 
 # Architecture
+**Packages**
+* Python
 
+**Frameworks**
+* Shannon Health Website
+* Shannon MyChart
+* Bluescape
