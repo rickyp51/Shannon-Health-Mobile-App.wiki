@@ -43,10 +43,10 @@ accent colors, icons, etc.)
 * Students attending ASU can receive medical treatment at a hospital/urgent near ASU by linking with the Shannon app and providing a valid OneCard.
 * Patients can search for specific information on different medical fields(ex. Cardiology, Dermatology, Ear nose, and throat) and be provided with links to different resources provided by Shannon.
 
-**UML Use Case Diagram**
+# UML Use Case Diagram
 ![Shannon Mobile App drawio (1)](https://user-images.githubusercontent.com/113733035/193372720-df6a7faa-3002-4c71-a246-26279658b14f.png)
 
-**Key use-cases**
+# Key use-cases
 
-**Architecture**
+# Architecture
 
