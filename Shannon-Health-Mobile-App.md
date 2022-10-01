@@ -46,3 +46,7 @@ accent colors, icons, etc.)
 **UML Use Case Diagram**
 ![Shannon Mobile App drawio (1)](https://user-images.githubusercontent.com/113733035/193372720-df6a7faa-3002-4c71-a246-26279658b14f.png)
 
+**Key use-cases**
+
+**Architecture**
+
