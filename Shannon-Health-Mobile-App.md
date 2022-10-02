@@ -46,6 +46,10 @@ accent colors, icons, etc.)
 # UML Use Case Diagram
 ![Shannon Mobile App drawio (1)](https://user-images.githubusercontent.com/113733035/193372720-df6a7faa-3002-4c71-a246-26279658b14f.png)
 
+# UI Sketches
+![Shannon_UI_Design](https://user-images.githubusercontent.com/112724987/193436320-6988e153-dc18-457f-b862-de82527b81e0.png)
+ches
+
 # Key use-cases
 **Searching for Doctors**
 * User will select the "Search for Providers"
