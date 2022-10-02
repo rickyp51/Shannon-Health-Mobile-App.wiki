@@ -48,7 +48,6 @@ accent colors, icons, etc.)
 
 # UI Sketches
 ![Shannon_UI_Design](https://user-images.githubusercontent.com/112724987/193436320-6988e153-dc18-457f-b862-de82527b81e0.png)
-ches
 
 # Key use-cases
 **Searching for Doctors**
