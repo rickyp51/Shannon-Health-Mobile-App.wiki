@@ -52,6 +52,7 @@ accent colors, icons, etc.)
 # Key use-cases
 **Searching for Doctors**
 > User will select the "Search for Providers" and a list of doctors will appear, the user will then select which doctor they would like to see. A Mechanize script will execute to input information from user into Shannon website. The results will then be displayed to the user.
+
 **View waiting times for treatment centers around San Angelo**
 > User will click the "View Waiting Times" button and a script will execute that retrieves the most updated waiting times. The user will then be redirected to a page where they will be able to view the waiting times and also be able to re-update the times.
 > User will click the "View My Bills" button and they will be prompted to login to their myChart. The user will then be able to view their bills in the app and also have an option to pay for it online.
