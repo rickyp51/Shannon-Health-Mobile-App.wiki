@@ -57,6 +57,8 @@ accent colors, icons, etc.)
 > User will click the "View My Bills" button and they will be prompted to login to their myChart. The user will then be able to view their bills in the app and also have an option to pay for it online.
 
 # Sequence Diagrams
+![Login Sequence Diagram drawio](https://user-images.githubusercontent.com/112724987/195468471-87a22d67-2085-4280-aae1-69f11a016d22.png)
+![Chatbot Sequence Diagram drawio](https://user-images.githubusercontent.com/112724987/195468474-83676682-9a35-4b26-a6b8-7e2ecef9aa1a.png)
 
 
 # Architecture
