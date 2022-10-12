@@ -60,7 +60,7 @@ accent colors, icons, etc.)
 
 
 # Architecture
-Our Main Stack includes:Python, Mechanize, Scrapy, Shannon Online Resources, and Bluescape.
-
+Our Main Stack includes: Python, Mechanize, Scrapy, Shannon Online Resources, and Bluescape.
+Software: We will be using Python. Python is user-friendly programming language and it has a plethora of libraries that we can utilize to help us overcome any obstacles we may face. We will use mechanize to be able to pick apart certain aspects of Shannon websites so we can display information to users in a fast and efficient manner. Scapy paired with Mechanize lets us submit information from users on their behalf and display results they are looking for.
 
 # UML Class diagram
