@@ -60,14 +60,7 @@ accent colors, icons, etc.)
 
 
 # Architecture
-**Packages**
-* Python
-* Mechanize
-* Scrapy 
+Our Main Stack includes:Python, Mechanize, Scrapy, Shannon Online Resources, and Bluescape.
 
-**Frameworks**
-* Shannon Health Website
-* Shannon MyChart
-* Bluescape
 
 # UML Class diagram
