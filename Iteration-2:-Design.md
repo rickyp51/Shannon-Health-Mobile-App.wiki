@@ -69,3 +69,5 @@ accent colors, icons, etc.)
 * Shannon Health Website
 * Shannon MyChart
 * Bluescape
+
+# UML Class diagram
