@@ -46,9 +46,6 @@ accent colors, icons, etc.)
 # UML Use Case Diagram
 ![Shannon Mobile App drawio (1)](https://user-images.githubusercontent.com/113733035/193372720-df6a7faa-3002-4c71-a246-26279658b14f.png)
 
-# UI Sketches
-![Shannon_UI_Design](https://user-images.githubusercontent.com/112724987/193436320-6988e153-dc18-457f-b862-de82527b81e0.png)
-
 # Key use-cases
 **Searching for Doctors**
 > User will select the "Search for Providers" and a list of doctors will appear, the user will then select which doctor they would like to see. A Mechanize script will execute to input information from user into Shannon website. The results will then be displayed to the user.
@@ -58,6 +55,8 @@ accent colors, icons, etc.)
 
 **View and pay bills online**
 > User will click the "View My Bills" button and they will be prompted to login to their myChart. The user will then be able to view their bills in the app and also have an option to pay for it online.
+
+# Sequence Diagrams
 
 
 # Architecture
