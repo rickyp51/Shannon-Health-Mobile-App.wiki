@@ -68,3 +68,6 @@ Software: We will be using Python. Python is user-friendly programming language 
 # UML Class diagram
 ![UML_Class_Diagram drawio](https://user-images.githubusercontent.com/112724987/196060849-3965989b-bbfd-4002-83c8-6ef8da783345.png)
 
+# Project Timeline
+
+[Shannon Project Timeline - Sheet1.pdf](https://github.com/rickyp51/Shannon-Health-Mobile-App/files/9795842/Shannon.Project.Timeline.-.Sheet1.pdf)
