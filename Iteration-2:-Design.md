@@ -66,8 +66,10 @@ Our Main Stack includes: Python, Mechanize, Scrapy, Shannon Online Resources, an
 Software: We will be using Python. Python is user-friendly programming language and it has a plethora of libraries that we can utilize to help us overcome any obstacles we may face. We will use mechanize to be able to pick apart certain aspects of Shannon websites so we can display information to users in a fast and efficient manner. Scapy paired with Mechanize lets us submit information from users on their behalf and display results they are looking for.
 
 # UML Class diagram
-![UML_Class_Diagram drawio](https://user-images.githubusercontent.com/112724987/196060849-3965989b-bbfd-4002-83c8-6ef8da783345.png)
+![UML_Class_Diagram drawio](https://user-images.githubusercontent.com/112724987/198150188-ff95f549-c89a-476b-8a93-c640d10c83b2.png)
+
 
 # Project Timeline
 
-[Shannon Project Timeline - Sheet1.pdf](https://github.com/rickyp51/Shannon-Health-Mobile-App/files/9795842/Shannon.Project.Timeline.-.Sheet1.pdf)
+![Project_Timeline](https://user-images.githubusercontent.com/112724987/198150200-d6475081-a7a5-400e-8e26-13801c2fd0d3.png)
+
