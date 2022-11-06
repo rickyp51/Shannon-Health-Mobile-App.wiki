@@ -1,13 +1,13 @@
 Requirements Analysis Document (RAD)
 
 ***
-Introduction
-> Purpose of the system
-> Scope of the system
-> Objectives and success criteria of the project
-> Definitions, acronyms, and abbreviations
-> References
-> Overview
+1. Introduction
+1. Purpose of the system
+1. Scope of the system
+1. Objectives and success criteria of the project
+1. Definitions, acronyms, and abbreviations
+1. References
+1. Overview
 
 
 Current system
