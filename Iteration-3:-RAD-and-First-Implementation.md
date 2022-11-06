@@ -7,6 +7,8 @@ The purpose of our Shannon Health Mobile app is to provide patients with easy ac
 
 **ii. Scope**
 
+Our goal with this project is to be a "one stop shop" for patients to easily have access to all the resources and tools Shannon has to offer.
+
 Current system
 
 Proposed system
