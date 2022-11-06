@@ -1,9 +1,11 @@
 # 1. Introduction
 
 ***
-i. Purpose of the system
+**i. Purpose of the system**
 
 The purpose of our Shannon Health Mobile app is to provide patients with easy access to various aspects of the Shannon Health ecosystem and serve as a tool to help patients efficiently find the answers they are looking for.
+
+**ii. Scope**
 
 Current system
 
