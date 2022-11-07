@@ -14,6 +14,23 @@ The purpose of our Shannon Health Mobile app is to provide patients with easy ac
 
 **iii. Objectives and success criteria of the project**
 
+* The success criteria of the project is that the client (Shannon) finds the app suitable and is held to all the standards they were looking for.
+* Make the app as easy to use for older users as well as the average user.
+* Provide patients with a reliable, robust system to fulfill all their needs as a patient.
+
+**iv. Definitions, acronyms, and abbreviations**
+
+Nearby Clinics - The Shannon Health app will use the phones location services to find out where they are currently located. The app will then map out all the Shannon Locations and show you which clinic is the closest by.
+
+ChatBot - The chat bot is a robotic helper which you would be able to communicate with. The chat bot would be able to redirect or provide patients with the resources they are looking for.
+
+Contact Us - Patients will be able to easily find Shannon's contact information for quick help (phone number, email, address, etc.)
+
+Check waiting times - Patients will be able to quickly view all the wait times for various clinics to help them decide which will be the quickest to see them.
+
+
+
+
 
 # 2. Current system
 ***
