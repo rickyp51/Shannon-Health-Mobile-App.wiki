@@ -43,3 +43,15 @@ The Shannon Health app will provide patients with various features that help the
 # 2. Current system
 ***
 Our current system is designed to provide users with easier Shannon Health services. Our system is not being created to completely replace the "Shannon on Demand" that already exists today. In addition to the functionality of this application that already exists, the goal of the current system is to create an application system that adds functions such as finding a very simple chatbot, finding a nearby Shannon hospital, and quickly finding a doctor in charge in conjunction with urgent care.
+
+# 3. Current system
+***
+**i. Overview**
+
+
+**ii. Functional Requirements**
+
+**iii. Non functional Requirements**
+
+**iv. System Models**
+
