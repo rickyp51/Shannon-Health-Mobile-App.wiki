@@ -16,24 +16,3 @@ The purpose of our Shannon Health Mobile app is to provide patients with easy ac
 # 2. Current system
 ***
 Our current system is designed to provide users with easier Shannon Health services. Our system is not being created to completely replace the "Shannon on Demand" that already exists today. In addition to the functionality of this application that already exists, the goal of the current system is to create an application system that adds functions such as finding a very simple chatbot, finding a nearby Shannon hospital, and quickly finding a doctor in charge in conjunction with urgent care.
-
-Proposed system
-Overview
-Functional requirements
-Non functional requirements
-Usability
-Reliability
-Performance
-Supportability
-Implementation
-Interface
-Packaging
-Legal
-
-System models
-Scenarios
-Use case model
-Object model
-Dynamic model
-User interface—navigational paths and screen mock-ups
-Glossary
