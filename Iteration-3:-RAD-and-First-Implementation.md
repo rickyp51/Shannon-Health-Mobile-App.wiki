@@ -12,6 +12,8 @@ The purpose of our Shannon Health Mobile app is to provide patients with easy ac
 * Supply patients with Doctor information/ helping find a Doctor right for them.
 * Showing all Shannon locations and wait times for convenience.
 
+**iii. Objectives and success criteria of the project**
+
 
 # 2. Current system
 ***
