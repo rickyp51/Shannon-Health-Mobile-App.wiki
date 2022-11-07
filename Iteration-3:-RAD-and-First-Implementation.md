@@ -29,6 +29,13 @@ Contact Us - Patients will be able to easily find Shannon's contact information 
 Check waiting times - Patients will be able to quickly view all the wait times for various clinics to help them decide which will be the quickest to see them.
 
 
+**v. References**
+
+* https://kotlinlang.org/docs/multiplatform-mobile-getting-started.html
+* https://firebase.google.com/docs
+
+**vi. Overview**
+The Shannon Health app will provide patients with various features that help them easily find the services or resources they are looking for. Features such as providing the urgent Care wait times, Chat bot feature, Links to MyChart, Launching telemedicine visits, Paying bills within the app, and search for doctors in the Shannon Medical system. 
 
 
 
