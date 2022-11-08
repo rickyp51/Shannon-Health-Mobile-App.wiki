@@ -69,6 +69,7 @@ Our current system is designed to provide users with easier Shannon Health servi
 
 
 **iii. Non functional Requirements**
+
    a. usability
      -	The system should check that the email is valid.
      -	To create a Shannon account, the user should get a certification mail within 3 minutes.
@@ -104,6 +105,7 @@ Our current system is designed to provide users with easier Shannon Health servi
         "non-reciprocal" license or open source licensing.
 
 **iv. System Models**
+
     a. Scenarios 
 ![Scenarios](https://user-images.githubusercontent.com/112724987/200454051-657b2112-4290-48df-9fc1-6f5f5a2fc480.jpg)
 
