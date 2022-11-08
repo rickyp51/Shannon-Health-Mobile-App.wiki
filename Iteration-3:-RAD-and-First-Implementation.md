@@ -120,3 +120,4 @@ Our current system is designed to provide users with easier Shannon Health servi
 
     e. User interface—navigational paths and screen mock-ups
 
+# 4. Glossary
