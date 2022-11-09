@@ -131,3 +131,5 @@ Contact Us - Patients will be able to easily find Shannon's contact information 
 Check waiting times - Patients will be able to quickly view all the wait times for various clinics to help them decide which will be the quickest to see them.
 
 Check prescription - Patient will be able to check their prescription and also be able to pay for their prescription. User will also be able to check the status of their order.
+
+Search for Doctor - Patients will be able to search for doctors in a specific medical field.
