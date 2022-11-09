@@ -70,7 +70,7 @@ Our current system is designed to provide a user friendly experience that makes 
 
 **iii. Non functional Requirements**
 
-   a. usability
+   a. Usability
      -	The system should check that the email is valid.
      -	To create a Shannon account, the user should get a certification mail within 3 minutes.
      -	If an account already exists, the user should be able to log in within 1 minute.
