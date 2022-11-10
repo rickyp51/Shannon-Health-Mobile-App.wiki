@@ -119,6 +119,7 @@ Our current system is designed to provide a user friendly experience that makes 
 ![UML_Class_Diagram drawio](https://user-images.githubusercontent.com/112724987/200454623-17e9ab9c-6151-4d6f-b8d3-ee54026ba944.png)
 
     e. User interface—navigational paths and screen mock-ups
+![UI_Design](https://user-images.githubusercontent.com/112724987/200989255-ec7b795a-c85d-4ac3-b432-29d5daee254c.jpg)
 
 # 4. Glossary
 ***
