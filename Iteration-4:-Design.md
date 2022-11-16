@@ -35,3 +35,7 @@ The purpose of our Shannon Health Mobile app system is to provide patients with 
 
 # 4. .Subsystem services
 ***
+
+* Glossary
+
+* Appendix. Project Plan
