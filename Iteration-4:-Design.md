@@ -37,6 +37,8 @@ The Shannon Health app will provide patients with various features that help the
 
 **ii. Subsystem decomposition**
 
+![Subsystem_Decomposition](https://user-images.githubusercontent.com/112724987/202319064-d991761e-732d-4658-a838-de1b3e4e89e5.png)
+
 **iii. Hardware/software mapping**
 
 **iv. Persistent data management**
