@@ -1,15 +1,15 @@
 # 1. Introduction
 ***
 
-**i.Purpose of the system**
+**i. Purpose of the system**
 
 The purpose of our Shannon Health Mobile app system is to provide patients with easy access to various aspects of the Shannon Health ecosystem and serve as a tool to help patients efficiently find the answers they are looking for.
 
-**ii.Design goals**
+**ii. Design goals**
 
 Our design goal with this project is to be a "one stop shop" for patients to easily have access to all the resources and tools Shannon has to offer.
 
-**iii.Definitions, acronyms, and abbreviations**
+**iii. Definitions, acronyms, and abbreviations**
 
 Nearby Clinics - The Shannon Health app will use the phones location services to find out where they are currently located. The app will then map out all the Shannon Locations and show you which clinic is the closest by.
 
@@ -19,11 +19,11 @@ Contact Us - Patients will be able to easily find Shannon's contact information 
 
 Check waiting times - Patients will be able to quickly view all the wait times for various clinics to help them decide which will be the quickest to see them.
 
-**iv.References**
+**iv. References**
 * https://kotlinlang.org/docs/multiplatform-mobile-getting-started.html
 * https://firebase.google.com/docs
 
-**v.Overview**
+**v. Overview**
 
 The Shannon Health app will provide patients with various features that help them easily find the services or resources they are looking for. Features such as providing the urgent Care wait times, Chat bot feature, Links to MyChart, Launching telemedicine visits, Paying bills within the app, and search for doctors in the Shannon Medical system.
 
@@ -33,21 +33,21 @@ The Shannon Health app will provide patients with various features that help the
 # 3. Proposed software architecture
 ***
 
-**i.Overview**
+**i. Overview**
 
-**ii.Subsystem decomposition**
+**ii. Subsystem decomposition**
 
-**iii.Hardware/software mapping**
+**iii. Hardware/software mapping**
 
-**iv.Persistent data management**
+**iv. Persistent data management**
 
-**v.Access control and security**
+**v. Access control and security**
 
-**vi.Global software control**
+**vi. Global software control**
 
-**vii.Boundary conditions**
+**vii. Boundary conditions**
 
-# 4. .Subsystem services
+# 4. Subsystem services
 ***
 
 * Glossary
