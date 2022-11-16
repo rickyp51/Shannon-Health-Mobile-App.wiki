@@ -65,4 +65,5 @@ Check prescription - Patient will be able to check their prescription and also b
 Search for Doctor - Patients will be able to search for doctors in a specific medical field.
 
 * Appendix. Project Plan
+
 ![Project_Plan](https://user-images.githubusercontent.com/112724987/202288883-c6000d49-5965-413b-90d9-1d4de67cebb2.png)
