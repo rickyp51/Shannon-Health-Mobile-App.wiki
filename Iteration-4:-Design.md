@@ -27,7 +27,7 @@ Check waiting times - Patients will be able to quickly view all the wait times f
 
 The Shannon Health app will provide patients with various features that help them easily find the services or resources they are looking for. Features such as providing the urgent Care wait times, Chat bot feature, Links to MyChart, Launching telemedicine visits, Paying bills within the app, and search for doctors in the Shannon Medical system.
 
-# 2. Current software architecture
+
 ***
 
 # 3. Proposed software architecture
