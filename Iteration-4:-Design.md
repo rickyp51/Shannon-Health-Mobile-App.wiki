@@ -57,6 +57,18 @@ We will build each component/function separately to allow for modularity and org
 
 **vii. Boundary conditions**
 
+Startup Condition -
+
+When the system is initialized the screen manager will run and it will load the login page/function. While in the login page function the user will only have access to the login page function (aside from the check nearby clinics & create account functions). This is to ensure the safety of other users and the overall safety of the app. Once they are successfully logged on or have created an account they will be redirected to the homepage where they will have access to the rest of the system/components.
+
+Shutdown Condition -
+
+Like all other apps on android and iOS, the user will be able to shutdown the app by entering their OS's app manager and closing the application manually. Additionally users will be able to log out of the app which will bring them back to the login function page where they will be able to log back in or log into a different account.
+
+Error Behavior -
+
+If the user is to run into an error, the system will log the error and display an error message to the user. The user will then be redirected to the last page they were on before they encountered the error, if the issue persists the user will have the option to report the error to the developer and the app will restart. 
+
 # 4. Subsystem services
 ***
 ![chatbot_subsystem](https://user-images.githubusercontent.com/112724987/202327172-f3a4411c-e46f-4339-a9f3-bc038ba465fc.png)
