@@ -61,6 +61,7 @@ We will build each component/function separately to allow for modularity and org
 ***
 ![chatbot_subsystem](https://user-images.githubusercontent.com/112724987/202327172-f3a4411c-e46f-4339-a9f3-bc038ba465fc.png)
 
+![menu_subsystem](https://user-images.githubusercontent.com/112724987/202328419-8b92eb7b-6965-4f87-a95a-74cf544cc971.png)
 * Glossary
 
 Nearby Clinics - The Shannon Health app will use the phones location services to find out where they are currently located. The app will then map out all the Shannon Locations and show you which clinic is the closest by.
