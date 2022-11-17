@@ -49,6 +49,8 @@ The Shannon Health app will provide patients with various features that help the
 
 **vi. Global software control**
 
+We will build each component/function separately to allow for modularity and organization. Once we have completed and tested our individual components to our satisfaction we will then tie it all together using a screen manager. The user will start off in the login page and they will be able to navigate the various parts of the system by interacting with different buttons and their corresponding functions. For example while in the login page the user will be able to check the nearby clinics. Once the user clicks the nearby clinics button the screen manager will then take the user to the nearby clinics page where they would be able to input their geographical data to see what clinics are nearby.  
+
 **vii. Boundary conditions**
 
 # 4. Subsystem services
