@@ -41,6 +41,8 @@ The Shannon Health app will provide patients with various features that help the
 
 **iii. Hardware/software mapping**
 
+![Hardware_software_mapping](https://user-images.githubusercontent.com/112724987/202321490-28041c84-4173-4e22-b2ec-79321cddc360.png)
+
 **iv. Persistent data management**
 
 **v. Access control and security**
