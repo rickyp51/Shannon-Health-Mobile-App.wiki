@@ -45,6 +45,8 @@ The Shannon Health app will provide patients with various features that help the
 
 **iv. Persistent data management**
 
+![Persistent data management](https://user-images.githubusercontent.com/112724987/202325120-3c3db5fe-de5d-4656-9f4a-4fd7fca7a1a3.png)
+
 **v. Access control and security**
 
 **vi. Global software control**
