@@ -59,6 +59,7 @@ We will build each component/function separately to allow for modularity and org
 
 # 4. Subsystem services
 ***
+![chatbot_subsystem](https://user-images.githubusercontent.com/112724987/202327172-f3a4411c-e46f-4339-a9f3-bc038ba465fc.png)
 
 * Glossary
 
