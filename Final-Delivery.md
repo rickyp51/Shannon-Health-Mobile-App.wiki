@@ -5,7 +5,8 @@
 [SDD.pdf](https://github.com/rickyp51/Shannon-Health-Mobile-App/files/10158651/SDD.pdf)
 
 # 3. Installation Guide
-[Installation.docx](https://github.com/rickyp51/Shannon-Health-Mobile-App/files/10180415/Installation.docx)
+[Installation.pdf](https://github.com/rickyp51/Shannon-Health-Mobile-App/files/10181709/Installation.pdf)
+
 
 
 # 4. User Manual
