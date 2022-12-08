@@ -10,7 +10,8 @@
 
 
 # 4. User Manual
-[user_manual.docx](https://github.com/rickyp51/Shannon-Health-Mobile-App/files/10180583/user_manual.docx)
+[user_manual.pdf](https://github.com/rickyp51/Shannon-Health-Mobile-App/files/10181718/user_manual.pdf)
+
 
 
 # 5. presentation
